@@ -1,0 +1,88 @@
+/* Header Styling */
+header {
+    background-color: white;
+    padding: 0;
+    border-bottom: 2px solid #e72929; /* Tăng độ dày của đường viền để nổi bật */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Thêm hiệu ứng đổ bóng nhẹ */
+    position: sticky; /* Giữ header cố định khi cuộn */
+    top: 0;
+    z-index: 1000; /* Đảm bảo header luôn ở trên cùng */
+}
+
+/* Logo Link Styling */
+a.logo {
+    font-weight: bold;
+    padding: 1em;
+    font-size: 1.5rem; /* Tăng kích thước logo */
+    color: #e72929; /* Logo có màu nổi bật */
+    text-decoration: none; /* Loại bỏ gạch chân cho logo */
+    transition: color 0.3s ease; /* Hiệu ứng màu mượt mà */
+}
+
+a.logo:hover {
+    color: #af1313; /* Thay đổi màu logo khi hover */
+}
+
+/* Link Styling */
+a {
+    color: #af1313;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease; /* Thêm hiệu ứng chuyển màu */
+}
+
+a:hover {
+    background-color: #e72929;
+    color: white;
+    border-radius: 0.5rem; /* Thêm bo tròn khi hover */
+}
+
+/* Container Styling */
+.container {
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* Canh giữa logo và navigation theo chiều dọc */
+    max-width: 1200px; /* Giới hạn chiều rộng của container */
+    padding: 0 2rem; /* Thêm khoảng cách bên trong */
+}
+
+/* Navigation Menu */
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex; /* Căn các mục menu theo hàng ngang */
+}
+
+nav ul li {
+    margin: 0 0.5rem; /* Thêm khoảng cách giữa các mục menu */
+}
+
+nav ul li a {
+    padding: 1em;
+    display: block;
+    font-size: 1rem; /* Kích thước chữ dễ đọc */
+    transition: background-color 0.3s ease, color 0.3s ease; /* Hiệu ứng chuyển màu */
+}
+
+/* Responsive Styling */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column; /* Điều chỉnh hướng của container khi trên màn hình nhỏ */
+        align-items: flex-start;
+    }
+
+    nav ul {
+        flex-direction: column; /* Menu chuyển thành dọc trên màn hình nhỏ */
+        width: 100%; /* Menu chiếm toàn bộ chiều ngang */
+    }
+
+    nav ul li {
+        margin: 0.5rem 0; /* Tăng khoảng cách giữa các mục menu */
+    }
+
+    nav ul li a {
+        text-align: left; /* Canh trái cho các liên kết */
+        padding: 0.75rem 1.5rem; /* Thêm khoảng cách cho mục menu trên màn hình nhỏ */
+    }
+}

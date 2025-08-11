@@ -1,0 +1,103 @@
+/* General Styling for the List */
+ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  list-style-type: none;
+  padding: 0;
+  margin: 2rem 0; /* Thêm khoảng cách trên và dưới danh sách */
+}
+
+/* Product Card Styling */
+ul li a {
+  height: 27rem;
+  width: 20rem;
+  border: 1px solid #e6e6e6; /* Màu viền nhạt hơn để tạo cảm giác mềm mại */
+  border-radius: 1rem;
+  margin: 1rem; /* Tăng khoảng cách giữa các thẻ */
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: #fff; /* Nền trắng cho các thẻ */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Thêm shadow để làm nổi bật */
+  color: #e72929;
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Hiệu ứng hover mượt mà */
+}
+
+ul li a:hover {
+  opacity: 0.95;
+  cursor: pointer;
+  transform: translateY(-5px); /* Nhẹ nhàng nhấc thẻ lên khi hover */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); /* Shadow sâu hơn khi hover */
+}
+
+/* Content Inside the Product Card */
+.content {
+  padding: 1rem;
+  position: relative;
+  flex: 1;
+}
+
+.favorite {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 1.5rem; /* Tăng kích thước icon yêu thích */
+  color: #e72929; /* Màu sắc nổi bật hơn */
+  transition: color 0.3s ease; /* Thêm hiệu ứng chuyển màu */
+}
+
+.favorite.not {
+  color: #333; /* Màu đen đậm cho trạng thái không yêu thích */
+}
+
+.favorite:hover {
+  color: #ff6666; /* Đổi màu khi hover vào icon yêu thích */
+}
+
+/* Product Item Footer Styling */
+.product-item-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto; /* Đẩy footer xuống dưới cùng thẻ */
+  position: relative;
+  padding-top: 1rem;
+  border-top: 1px solid #f0f0f0; /* Đường viền nhẹ ở phía trên footer */
+}
+
+.origins {
+  flex: 9;
+}
+
+.origins span {
+  border-radius: 2rem;
+  background-color: #f0f0f0;
+  color: #666;
+  font-size: 0.8rem;
+  margin-right: 0.5rem;
+  padding: 0.2rem 0.5rem; /* Thêm khoảng cách bên trong */
+  display: inline-block;
+}
+
+.cook-time {
+  font-size: 0.85rem;
+  flex: 5;
+  text-align: right;
+  color: #999;
+}
+
+.price {
+  color: #424242;
+  margin-top: 0.3rem;
+}
+
+.product-item-footer .price {
+  position: absolute;
+  bottom: -1rem;
+  left: 0;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #e72929; /* Đổi màu giá sản phẩm để nổi bật */
+}
